@@ -100,6 +100,17 @@
   </div>  
   <%- include('bodyIncludes.ejs') %>
   <style>
+    /* styles.css deixa todo .btn com width:100% no mobile; o botão do olho
+       é absoluto dentro do campo e acabava cobrindo o input inteiro. */
+    #togglePassword {
+      width: 36px !important;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      right: 4px !important;
+    }
+
     #togglePassword:hover {
       background: none !important;
       color: #6c757d !important;

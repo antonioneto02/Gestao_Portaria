@@ -5,6 +5,7 @@ module.exports = {
   Visitante:           require('./Visitante'),
   HorarioAgendamento:  require('./HorarioAgendamento'),
   CargaPortaria:       require('./CargaPortaria'),
+  MovVeiculo:          require('./MovVeiculo'),
   DimCliente:          require('./DimCliente'),
   DimMotorista:        require('./DimMotorista'),
   FatoFilaNotificacao: require('./FatoFilaNotificacao'),

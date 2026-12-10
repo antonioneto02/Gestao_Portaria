@@ -9,6 +9,7 @@
     <div class="nav-section">
       <span class="nav-label nav-text">Principal</span>
       <a class="nav-item <%= currentPath === '/' || currentPath === '/dashboard' ? 'active' : '' %>" href="/dashboard"><i class="bi bi-people"></i> <span class="nav-text">Visitas Portaria</span></a>
+      <a class="nav-item <%= currentPath && currentPath.startsWith('/portaria-placas') ? 'active' : '' %>" href="/portaria-placas"><i class="bi bi-car-front"></i> <span class="nav-text">Portaria — Placas</span></a>
       <a class="nav-item <%= currentPath && currentPath.startsWith('/retiras') ? 'active' : '' %>" href="/retiras"><i class="bi bi-calendar-check"></i> <span class="nav-text">Retiras Portaria</span></a>
       <a class="nav-item <%= currentPath && currentPath.startsWith('/cargas-portaria') ? 'active' : '' %>" href="/cargas-portaria"><i class="bi bi-truck"></i> <span class="nav-text">Cargas Portaria</span></a>
     </div>

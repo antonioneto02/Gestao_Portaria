@@ -48,6 +48,7 @@ O sistema resolve problemas como:
 | **Conferência** | Listagem e registro de conferência de entregas |
 | **Cargas/Portaria** | Gestão de cargas na portaria (cadastro e listagem) |
 | **Retiras** | Controle de horários e reserva de docas para retirada |
+| **Portaria — Placas** | ENTROU/SAIU por placa (celular e PC), pátio por portaria (Matriz/Guatupê), retroativo e cancelamento. Tabela `MOV_VEICULO` (DDL em `sql/E7_MOV_VEICULO.sql`); a Carteira lê PLACA, SENTIDO e DT_EVENTO |
 
 ### Modelos de dados
 

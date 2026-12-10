@@ -13,6 +13,7 @@
     "AGENDAMENTO_PORTAL",
     "CARGAS_PORTARIA",
     "HORARIOS_AGENDAMENTO",
+    "MOV_VEICULO",
     "VISITANTES"
   ],
   "health": {

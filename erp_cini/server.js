@@ -31,6 +31,7 @@ const conferenciaModel    = require('./models/conferenciaModel');
 const userModel           = require('./models/userModel');
 const cargaPortariaModel  = require('./models/cargaPortariaModel');
 const notificacaoModel    = require('./models/notificacaoModel');
+const movVeiculoModel     = require('./models/movVeiculoModel');
 const fatoPedidoModel     = require('./models/fatoPedidoModel');
 const multer    = require('multer');
 const uploadDir = path.join(__dirname, 'uploads');
@@ -406,6 +407,9 @@ app.post('/agendamentos/:id/concluir', ensureAuth, express.json(), async (req, r
     return res.status(500).json({ success: false, message: 'Erro ao atualizar status' });
   }
 });
+
+// E7: portaria por placa (ENTROU/SAIU).
+app.use(require('./routes/portariaPlacas').criarRotas({ ensureAuth, getSessionUser, modelo: movVeiculoModel }));
 
 app.get('/agendamentos', ensureAuth, async (req, res) => {
   let agendamentos = [];

@@ -84,6 +84,10 @@ app.use((req, res, next) => {
   } catch (e) {}
   return next();
 });
+// Estaticos do proprio app primeiro (no container nao existe ..\PortalConsultasCini: /css e /js davam 404 e o menu ficava sem estilo).
+// A pasta do Portal segue como reserva para quem roda fora do container.
+app.use('/css',    express.static(path.join(__dirname, 'public', 'css')));
+app.use('/js',     express.static(path.join(__dirname, 'public', 'js')));
 app.use('/css',    express.static(path.join(__dirname, '..', 'PortalConsultasCini', 'public', 'css')));
 app.use('/js',     express.static(path.join(__dirname, '..', 'PortalConsultasCini', 'public', 'js')));
 app.use('/images', express.static(path.join(__dirname, '..', 'PortalConsultasCini', 'public', 'images')));
